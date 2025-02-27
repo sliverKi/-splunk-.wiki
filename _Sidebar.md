@@ -8,7 +8,7 @@
         <li><a href="https://naver.com">docker 전용 운영 폴더 생성</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Dockerfile-CentOS:7">Dockerfile 작성</li>
         <li><a href="https://naver.com">.env 파일 생성</li>
-        <li><a href="https://naver.com">docker-compose.yml작성</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/docker%E2%80%90compose-CentOS:7">docker-compose.yml작성</li>
       </ul>
   </details>
   <details>
