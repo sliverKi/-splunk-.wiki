@@ -1,4 +1,4 @@
-<h3>GO HOME > </h3>
+<h6><a href=""https://github.com/sliverKi/-splunk-/wiki> > GO HOME </h6>
 <h1>OS</h1>
   <details>
     <summary>CentOS:7</summary>
