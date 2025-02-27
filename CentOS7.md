@@ -1,4 +1,4 @@
-# CentOS:7 yum.repos.d 경로 변경
+# CentOS7 yum.repos.d 경로 변경
 
 ## 1. 개요  
 CentOS 7에서 패키지를 설치시, 더 이상 기본 미러서버를 지원하지 않음
