@@ -4,7 +4,6 @@
 networks:
   spnet:
     driver: bridge
-    external: true
     ipam:
       config:
         - subnet: 1xx.1xx.A.0/24
