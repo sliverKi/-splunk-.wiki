@@ -1,6 +1,6 @@
 Splunk with Docker
 ### CentOS:7  
-- [yum.repos.d 경로 변경](./CentOS7/yum_reposd_변경)  
+- [yum.repos.d 경로 변경](./yum.repos.d)  
 - [docker-install](./CentOS7/docker_install)  
 - [docker 전용 운용 폴더 생성](./CentOS7/docker_운용_폴더)  
 - [Dockerfile 작성](./Dockerfile-CentOS:7)  
