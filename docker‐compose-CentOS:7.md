@@ -134,3 +134,5 @@ services:
       spnet:
         ipv4_address: 1xx.1xx.A.xxx
 ```
+
+![Image](https://github.com/user-attachments/assets/59af84e7-25c1-44ab-91fc-836c9bb22c56)
