@@ -1,4 +1,4 @@
-##Install baseOS and splunk (All packages)
+## Install baseOS and splunk (All packages)
 
 ```
 FROM centos:7
