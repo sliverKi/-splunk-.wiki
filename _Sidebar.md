@@ -3,7 +3,7 @@
   <details>
     <summary>CentOS:7</summary>
       <ul>
-        <li><a href="https://github.com/sliverKi/-splunk-/wiki/CentOS7">yum.repos.d 경로 변경</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/yum.repos.d">yum.repos.d 경로 변경</li>
         <li><a href="https://naver.com">docker install</li>
         <li><a href="https://naver.com">docker 전용 운영 폴더 생성</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Dockerfile-CentOS:7">Dockerfile 작성</li>
