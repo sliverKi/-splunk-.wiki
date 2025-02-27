@@ -1,1 +1,1 @@
-GO HOME
+<h6><a href="https://github.com/sliverKi/-splunk-/wiki"> > GO HOME </h6>
