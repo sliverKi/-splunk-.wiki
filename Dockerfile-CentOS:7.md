@@ -11,7 +11,7 @@ COPY CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo
 
 
 RUN yum clean all && yum makecache fast && yum repolist && yum -y update && yum upgrade && 
-yum -y install curl nc tar wget unzip bzip2 net-tools procps ps misc tree
+yum -y install curl nc tar wget unzip bzip2 gzip net-tools procps psmisc tree lsof bind-utils
 
 
 WORKDIR /opt<br>
