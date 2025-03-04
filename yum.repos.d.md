@@ -8,7 +8,7 @@ CentOS 7에서 패키지를 설치시, 더 이상 기본 미러서버를 지원�
 
 ### 2.1 `cd /etc/yum.repos.d > vi CentOS-Base.repo`  
   
-[os]
+[base]
 <br>baseurl=http://mirror.kakao.com/centos/$releasever/os/$basearch/
 <br>gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
 
@@ -18,6 +18,10 @@ CentOS 7에서 패키지를 설치시, 더 이상 기본 미러서버를 지원�
 
 [updates]
 <br>baseurl=http://mirror.kakao.com/centos/$releasever/updates/$basearch/
+<br>gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+[centosplus]
+<br>baseurl=http://mirror.kakao.com/centos/$releasever/centosplus/$basearch/
 <br>gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
 ## 3. 서버 재시작
   
