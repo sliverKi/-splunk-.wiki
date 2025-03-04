@@ -35,3 +35,6 @@ RUN echo "OPTIMISTIC_ABOUT_FILE_LOCKING=1" >> /opt/splunk/etc/splunk-launch.conf
 
 CMD ["/opt/splunk/bin/splunk", "start", "--accept-license", "--answer-yes", "--no-prompt"]
 ```
+
+> image size: 3.86G
+> splunk(9.1.4) offical image size : 2.6G
