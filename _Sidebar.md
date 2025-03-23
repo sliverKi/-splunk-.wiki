@@ -3,6 +3,7 @@
   <details>
     <summary>CentOS:7</summary>
       <ul>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/">디스크 파티션 재할당</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/yum.repos.d">yum.repos.d 경로 변경</li>
         <li><a href="https://naver.com">docker install</li>
         <li><a href="https://naver.com">docker 전용 운영 폴더 생성</li>
