@@ -34,5 +34,7 @@ yum -y install nc lsof wget curl tar bzip2 gzip unzip psmisc procps tree bind-ut
 
 
 >  ## 3. Linux-TimeZone 변경
-date
+date<p>
+```
 ln -sf 
+```
