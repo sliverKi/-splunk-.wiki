@@ -31,4 +31,8 @@ vi /etc/yum.repos.d/CentOS-Base.repo
 ``` 
 yum -y install nc lsof wget curl tar bzip2 gzip unzip psmisc procps tree bind-utils net-tools tcpdump sudo
 ```
-  
+
+
+>  ## 3. Linux-TimeZone 변경
+date
+ln -sf 
