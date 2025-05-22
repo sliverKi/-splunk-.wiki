@@ -10,6 +10,7 @@
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Dockerfile-CentOS:7">Dockerfile 작성</li>
         <li><a href="https://">.env 파일 생성</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/docker%E2%80%90compose-CentOS:7">docker-compose.yml작성</li>
+        <li><a href="https://">Trouble-Shooting: no space left on device</li>
       </ul>
   </details>
   <details>
