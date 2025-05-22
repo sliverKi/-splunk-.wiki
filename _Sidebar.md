@@ -5,7 +5,7 @@
       <ul>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Reallocate-diskPartition">디스크 파티션 재할당</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/yum.repos.d">yum.repos.d 경로 변경</li>
-        <li><a href="https://">docker install</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/docker_Install">docker 설치</li>
         <li><a href="https://">docker 전용 운영 폴더 생성</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Dockerfile-CentOS:7">Dockerfile 작성</li>
         <li><a href="https://">.env 파일 생성</li>
