@@ -14,7 +14,5 @@
 
 #### Rocky:9.3
 
-### 2. Configuration Indexer Clustering
-
-
-### 3. Configuration Search Header Clustering
+### 1. Basic of Splunk
+- 구성요소 및 개념
