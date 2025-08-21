@@ -13,8 +13,9 @@
         <li><a href="https://">Trouble-Shooting: no space left on device</li>
       </ul>
   </details>
+<h1>Splunk</h1>
   <details>
-    <summary>Splunk</summary>
+    <summary>Concept</summary>
       <ul>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/구성요소 및 개념">구성요소 및 개념</li>
   </details>
