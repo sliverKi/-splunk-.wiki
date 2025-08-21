@@ -20,5 +20,5 @@
   <details>
     <summary>Concept</summary>
       <ul>
-        <li><a href="https://github.com/sliverKi/-splunk-/wiki/구기본 소개 와 구성 요소">기본 소개 와 구성 요소</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/기본-소개-와-구성-요소">기본 소개 와 구성 요소</li>
   </details>
