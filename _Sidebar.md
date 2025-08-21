@@ -12,6 +12,8 @@
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/docker%E2%80%90compose-CentOS:7">docker-compose.yml작성</li>
         <li><a href="https://">Trouble-Shooting: no space left on device</li>
       </ul>
+  </details>
+  <details>
     <summary>Rocky</summary>
   </details>
 <h1>Splunk</h1>
