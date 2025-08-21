@@ -13,4 +13,4 @@
 - [Trouble Shooting: No Space on left device](./On-premise 환경에서 디스크 공간이 없음)
 
 ### 1. Splunk
-- [기본 소개 와 구성 요소](./구성요소-및-개념)
+- [기본 소개 와 구성 요소](./기본-소개-와-구성-요소)
