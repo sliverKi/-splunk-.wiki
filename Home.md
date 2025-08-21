@@ -12,5 +12,5 @@
 - [docker-compose.yml 작성](./docker‐compose-CentOS:7)
 - [Trouble Shooting: No Space on left device](./On-premise 환경에서 디스크 공간이 없음)
 
-### 1. Basic of Splunk
+### 1. Splunk
 - 구성요소 및 개념
