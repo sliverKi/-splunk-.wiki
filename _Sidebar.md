@@ -18,7 +18,7 @@
   </details>
 <h1>Splunk</h1>
   <details>
-    <summary>기본 소개 및 구성 요소</summary>
+    <summary>개요</summary>
       <ul>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/기본-소개-와-구성-요소">기본 소개 와 구성 요소</li>
   </details>
