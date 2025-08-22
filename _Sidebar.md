@@ -21,4 +21,5 @@
     <summary>개요</summary>
       <ul>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/기본-소개-와-구성-요소">기본 소개 와 구성 요소</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/구성-요소-상세">구성 요소 상세</li>
   </details>
