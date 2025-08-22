@@ -1,4 +1,4 @@
-## Splunk with Docker
+## Contents
 
 ### 1. Initial Setup
 
