@@ -23,4 +23,5 @@
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/기본-소개-와-구성-요소">기본 소개 와 구성 요소</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/구성-요소-상세">구성 요소 상세</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-이동-방식">데이터 이동 방식</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-생명-주기">데이터 생명 주기</li>
   </details>
