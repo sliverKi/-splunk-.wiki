@@ -24,4 +24,10 @@
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/구성-요소-상세">구성 요소 상세</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-이동-방식">데이터 이동 방식</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-생명-주기">데이터 생명 주기</li>
+      </ul>
+     <summary>클러스터링</summary>
+       <ul>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/Index-clustering">Index-Clustering</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/SearchHead Clustering">SearchHead Clustering</li>
+       </ul>
   </details>
