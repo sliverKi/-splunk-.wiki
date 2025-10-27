@@ -27,7 +27,7 @@
       </ul>
      <summary>클러스터링</summary>
        <ul>
-        <li><a href="https://github.com/sliverKi/-splunk-/wiki/Index-clustering">Index-Clustering</li>
+        <li><a href="https://github.com/sliverKi/-splunk-/wiki/Index-cluster">Index Clustering</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/SearchHead Clustering">SearchHead Clustering</li>
        </ul>
   </details>
