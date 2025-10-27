@@ -17,3 +17,8 @@
 - [구성 요소 상세](./구성-요소-상세)
 - [데이터 이동 방식](./데이터-이동-방식)
 - [데이터 생명주기](./데이터-생명-주기)
+
+### 3. Clustering 
+- [Index Cluster](./Index-cluster) 
+- [SearchHead Cluster](./SearchHead-cluster)
+
