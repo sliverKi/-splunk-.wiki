@@ -25,6 +25,8 @@
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-이동-방식">데이터 이동 방식</li>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/데이터-생명-주기">데이터 생명 주기</li>
       </ul>
+  </details>
+  <details>
      <summary>클러스터링</summary>
        <ul>
         <li><a href="https://github.com/sliverKi/-splunk-/wiki/Index-cluster">Index Clustering</li>
