@@ -17,6 +17,8 @@ Splunk에서 `인덱스`는 Splunk Enterprise 플랫폼의 "논리적 단위의 
 | 예시 | index=idx_ftnt | db_hot_1234567_3456789_v1 |
 | 관계 | 폴더 | 파일 |
 
+> [**Bucket**](https://www.markdownguide.org/getting-started/)
+
 
 소규모 배포 환경에서는 단일 인스턴스가 데이터 수신, 데이터 입력, 검색 관리와 같은 다른 Splunk Enterprise 기능도 수행할 수 있다.
 반면 대규모 분산 배포 환경의 경우 데이터 수신, 데이터 입력 및 검색 관리 기능이 각 다른 Splunk Enterprise 구성 요소에 할당한다.
