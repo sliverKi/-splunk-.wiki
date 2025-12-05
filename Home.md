@@ -19,6 +19,6 @@
 - [데이터 생명주기](./데이터-생명-주기)
 
 ### 3. Clustering 
-- [Index Cluster](./Index-cluster) 
+- [Indexer Cluster](./Indexer-cluster) 
 - [SearchHead Cluster](./SearchHead-cluster)
 
